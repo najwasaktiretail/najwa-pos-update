@@ -1,5 +1,5 @@
 {
-  "version": "3.0.0",
-  "changelog": "✓ Perbaikan tampilan login\n✓ Peningkatan keamanan lisensi dengan NTP\n✓ Penambahan fitur stok opname konversi satuan\n✓ Perbaikan UI status bar",
-  "download_url": "https://github.com/najwasaktiretail/najwa-pos-update/releases/download/v2.1.0/NajwaSaktiPOS.exe"
+  "version": "4.1.0",
+  "changelog": "✓ Perbaikan Laba Rugi\n✓ Tambah Fitur TRansfer antar Kas\n✓ Perbaikan stock opname",
+  "download_url": "https://github.com/najwasaktiretail/najwa-pos-update/releases/download/v4.1.0/AstraPOS V4.1.0.exe"
 }
